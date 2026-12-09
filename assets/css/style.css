@@ -218,6 +218,13 @@
 .alternar:checked::before{transform:translateX(var(--esp-3))}
 .alternar:disabled{opacity:.6;cursor:not-allowed}
 .alternar:focus-visible{outline:3px solid var(--secundaria);outline-offset:3px}
+@media (max-width:480px){
+.cookies{padding-block:var(--esp-2)}
+.cookies-inner{gap:var(--esp-1)}
+.cookies-texto{font-size:var(--fonte-xs);line-height:1.4}
+.cookies-botoes{flex-wrap:nowrap}
+.btn-cookie{flex:1 1 0;min-width:0;padding:0 var(--esp-1);font-size:var(--fonte-xs)}
+}
 @media (min-width:960px){
 .cookies-inner{grid-template-columns:1fr auto;align-items:center;gap:var(--esp-2) var(--esp-4)}
 .cookies-painel{grid-column:1/-1;grid-template-columns:repeat(4,1fr)}

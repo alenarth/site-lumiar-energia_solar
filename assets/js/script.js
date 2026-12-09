@@ -87,6 +87,8 @@
       }
     });
     document.body.appendChild(banner);
+    // Mantém o botão flutuante do WhatsApp acima da barra sempre que a altura dela mudar.
+    if ('ResizeObserver' in window) new ResizeObserver(ajustarAltura).observe(banner);
   }
 
   function ajustarAltura() {
