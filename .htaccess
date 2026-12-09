@@ -17,6 +17,9 @@ ErrorDocument 404 /404.html
 
   # Bloqueia arquivos ocultos (exceto .well-known)
   RewriteRule (^|/)\.(?!well-known/) - [F]
+
+  # README do repositório não é servido pelo site
+  RewriteRule ^README\.md$ - [F]
 </IfModule>
 
 # Tipos de arquivo
