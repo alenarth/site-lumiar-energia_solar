@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade e Cookies | Lumiar Energia Solar</title>
+<meta name="description" content="Como a Lumiar Energia Solar trata dados pessoais e cookies no site lumiarsolar.com.br, conforme a LGPD.">
+<link rel="canonical" href="https://lumiarsolar.com.br/privacidade.html">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0B3D2E">
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/outfit-600.woff2" crossorigin>
+<link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/img/favicon.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Lumiar Energia Solar">
+<meta property="og:title" content="Política de Privacidade e Cookies | Lumiar Energia Solar">
+<meta property="og:url" content="https://lumiarsolar.com.br/privacidade.html">
+<meta property="og:image" content="https://lumiarsolar.com.br/assets/img/og-image.jpg">
+<style>
+@font-face{font-family:'Outfit';src:url('/assets/fonts/outfit-400.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Outfit';src:url('/assets/fonts/outfit-500.woff2') format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:'Outfit';src:url('/assets/fonts/outfit-600.woff2') format('woff2');font-weight:600;font-display:swap}
+:root{--primaria:#0B3D2E;--secundaria:#F5A623;--fundo:#F9FAFB;--texto:#111827;--destaque:#E7EFEA;--branco:#fff;--overlay:8,12,20;--fonte:'Outfit',system-ui,-apple-system,'Segoe UI',sans-serif;--esp-1:8px;--esp-2:16px;--esp-3:24px;--esp-4:32px;--esp-6:48px;--esp-8:64px;--esp-12:96px;--fonte-xs:14px;--fonte-base:16px;--fonte-md:18px;--fonte-lg:24px;--fonte-xl:32px;--fonte-2xl:clamp(36px,5vw,56px);--raio-sm:12px;--raio-lg:24px;--sombra-1:0 8px 24px rgba(17,24,39,.08);--sombra-2:0 16px 48px rgba(17,24,39,.16);--altura-cabecalho:var(--esp-8)}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+body{margin:0;font-family:var(--fonte);font-size:var(--fonte-base);font-weight:400;line-height:1.6;color:var(--texto);background:var(--fundo)}
+img,svg{display:block;max-width:100%}
+img{height:auto}
+h1,h2,h3{margin:0;font-weight:600;line-height:1.15}
+p{margin:0}
+a{color:inherit}
+.container{width:min(1180px,calc(100% - 48px));margin-inline:auto}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,label:focus-visible{outline:3px solid var(--secundaria);outline-offset:3px}
+.visualmente-oculto{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.pular-link{position:absolute;display:inline-flex;align-items:center;min-height:44px;left:var(--esp-2);top:calc(var(--esp-8)*-1);z-index:100;background:var(--secundaria);color:var(--texto);padding:var(--esp-1) var(--esp-2);border-radius:var(--raio-sm);font-weight:600}
+.pular-link:focus{top:var(--esp-1)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--esp-1);min-height:48px;padding:0 var(--esp-3);border:2px solid transparent;border-radius:var(--raio-sm);font:inherit;font-weight:600;line-height:1.15;text-align:center;text-decoration:none;cursor:pointer;transition:background-color .2s,box-shadow .2s,color .2s}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-primario{background:var(--secundaria);color:var(--texto)}
+.btn-primario:hover{box-shadow:var(--sombra-2);background:color-mix(in srgb,var(--secundaria) 88%,#fff)}
+.btn-claro{background:var(--branco);color:var(--primaria);border-color:var(--branco)}
+.btn-claro:hover{background:var(--destaque);border-color:var(--destaque)}
+.btn-contorno{background:transparent;color:var(--branco);border-color:var(--branco)}
+.btn-contorno:hover{background:rgba(255,255,255,.12)}
+.btn-escuro{background:var(--primaria);color:var(--branco)}
+.btn-escuro:hover{box-shadow:var(--sombra-2)}
+.cabecalho{position:sticky;top:0;z-index:50;background:var(--branco);box-shadow:var(--sombra-1)}
+.cabecalho-inner{position:relative;display:flex;align-items:center;justify-content:space-between;gap:var(--esp-2);min-height:var(--altura-cabecalho)}
+.logo{display:inline-flex;align-items:center;min-height:48px}
+.logo img{width:auto;height:var(--esp-6)}
+.menu-toggle{position:absolute;opacity:0;width:1px;height:1px}
+.menu-botao{display:grid;place-items:center;width:48px;height:48px;border-radius:var(--raio-sm);color:var(--primaria);cursor:pointer}
+.menu-botao svg{width:28px;height:28px}
+.menu-toggle:focus-visible+.menu-botao{outline:3px solid var(--secundaria);outline-offset:3px}
+.menu-toggle:checked+.menu-botao .icone-abrir,.menu-toggle:not(:checked)+.menu-botao .icone-fechar{display:none}
+.menu{display:none;position:absolute;top:100%;left:calc(var(--esp-3)*-1);right:calc(var(--esp-3)*-1);background:var(--branco);box-shadow:var(--sombra-2);padding:var(--esp-2) var(--esp-3) var(--esp-3)}
+.menu-toggle:checked~.menu{display:block}
+.menu ul{list-style:none;margin:0 0 var(--esp-2);padding:0}
+.menu a:not(.btn){display:flex;align-items:center;min-height:48px;min-width:44px;font-weight:500;text-decoration:none;color:var(--texto)}
+.menu a:not(.btn):hover{color:var(--primaria);text-decoration:underline;text-underline-offset:4px}
+.menu .btn{width:100%}
+@media (min-width:960px){
+.menu-botao{display:none}
+.menu{display:flex;align-items:center;gap:var(--esp-4);position:static;padding:0;box-shadow:none;background:none}
+.menu ul{display:flex;gap:var(--esp-3);margin:0}
+.menu .btn{width:auto}
+}
+</style>
+<link rel="stylesheet" href="/assets/css/style.css">
+<script src="/assets/js/script.js" defer></script>
+</head>
+<body>
+<a class="pular-link" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="cabecalho">
+  <div class="container cabecalho-inner">
+    <a class="logo" href="/" aria-label="Lumiar Energia Solar, página inicial">
+      <img src="/assets/img/logo.webp" alt="Lumiar Energia Solar" width="480" height="158">
+    </a>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Abrir menu" aria-controls="menu-principal">
+    <label for="menu-toggle" class="menu-botao" aria-hidden="true"><svg class="icone-abrir" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="icone-fechar" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg></label>
+    <nav class="menu" id="menu-principal" aria-label="Menu principal">
+      <ul>
+        <li><a href="/#servicos">Serviços</a></li>
+        <li><a href="/#simulador">Simulador</a></li>
+        <li><a href="/#sobre">Sobre</a></li>
+        <li><a href="/#depoimentos">Depoimentos</a></li>
+        <li><a href="/#faq">FAQ</a></li>
+      </ul>
+      <a class="btn btn-primario" href="https://wa.me/5562900000000?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20simular%20minha%20economia%20com%20energia%20solar.%20%28Pol%C3%ADtica%20de%20Privacidade%29" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Simular no WhatsApp</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo" class="pagina-interna">
+  <article class="container politica">
+    <h1>Política de Privacidade e Cookies</h1>
+    <p>Última atualização: 9 de dezembro de 2026.</p>
+    <p>Esta política explica como a Lumiar Energia Solar trata dados pessoais de quem visita o site lumiarsolar.com.br, em conformidade com a Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018, LGPD).</p>
+
+    <h2>1. Quem é o controlador</h2>
+    <ul>
+      <li><strong>Empresa:</strong> Lumiar Energia Solar</li>
+      <li><strong>CNPJ:</strong> 00.000.000/0001-00</li>
+      <li><strong>Endereço:</strong> Av. T-63, 1500, Sala 804 - Setor Bueno, Goiânia - GO, 74230-100</li>
+      <li><strong>Telefone:</strong> <a href="tel:+5562900000000">(62) 90000-0000</a></li>
+      <li><strong>WhatsApp:</strong> <a href="https://wa.me/5562900000000?text=Ol%C3%A1%21%20Quero%20falar%20sobre%20meus%20dados%20pessoais%20%28LGPD%29." target="_blank" rel="noopener">(62) 90000-0000</a></li>
+    </ul>
+
+    <h2>2. Quais dados tratamos</h2>
+    <ul>
+      <li><strong>Dados enviados voluntariamente pelo WhatsApp:</strong> nome, telefone, endereço da instalação, valor e foto da conta de luz e outras informações que você decidir compartilhar na conversa.</li>
+      <li><strong>Dados do simulador:</strong> o valor da conta e o tipo de instalação informados no simulador são calculados no seu próprio navegador. Eles não são enviados para nós, a menos que você clique para abrir o WhatsApp com a mensagem preenchida.</li>
+      <li><strong>Cookies e armazenamento local:</strong> conforme a escolha que você fizer no banner de cookies (veja a Política de Cookies abaixo).</li>
+    </ul>
+    <p>O site não tem formulários de cadastro e não coleta dados de pagamento.</p>
+
+    <h2>3. Para que usamos os dados</h2>
+    <ul>
+      <li>Responder ao seu contato e fazer a simulação e a proposta de energia solar.</li>
+      <li>Agendar a visita técnica e executar o serviço contratado.</li>
+      <li>Cumprir obrigações legais e regulatórias, como a homologação junto à distribuidora.</li>
+      <li>Exibir o mapa do escritório, somente se você aceitar os cookies funcionais.</li>
+    </ul>
+    <p>As bases legais são a execução de procedimentos preliminares a contrato a pedido do titular, o cumprimento de obrigação legal e, para os cookies não necessários, o seu consentimento (art. 7º da LGPD).</p>
+
+    <h2>4. Compartilhamento</h2>
+    <p>Não vendemos dados pessoais. Os dados podem ser compartilhados com:</p>
+    <ul>
+      <li><strong>Google:</strong> quando você aceita carregar o mapa, o Google Maps recebe dados técnicos de navegação (como endereço IP) e pode gravar cookies no seu navegador, conforme a política de privacidade do próprio Google.</li>
+      <li><strong>WhatsApp (Meta):</strong> as conversas acontecem no aplicativo WhatsApp e seguem também as regras de privacidade dele.</li>
+      <li><strong>Distribuidora de energia e parceiros de financiamento:</strong> apenas quando necessário para homologar o sistema ou analisar crédito que você solicitou.</li>
+    </ul>
+
+    <h2>5. Por quanto tempo guardamos</h2>
+    <p>Guardamos as conversas e os dados do atendimento pelo tempo necessário para a proposta, a execução do serviço, a garantia e o cumprimento de obrigações legais. Depois disso, os dados são excluídos ou anonimizados.</p>
+
+    <h2>6. Seus direitos</h2>
+    <p>Pelo art. 18 da LGPD, você pode pedir a qualquer momento:</p>
+    <ul>
+      <li>confirmação de que tratamos seus dados e acesso a eles;</li>
+      <li>correção de dados incompletos, inexatos ou desatualizados;</li>
+      <li>anonimização, bloqueio ou exclusão de dados desnecessários ou tratados em desconformidade com a lei;</li>
+      <li>portabilidade dos dados;</li>
+      <li>exclusão dos dados tratados com base no seu consentimento;</li>
+      <li>informação sobre com quem compartilhamos seus dados;</li>
+      <li>revogação do consentimento.</li>
+    </ul>
+
+    <h2>7. Como exercer seus direitos</h2>
+    <p>Fale com a gente pelo WhatsApp ou telefone <a href="tel:+5562900000000">(62) 90000-0000</a>, ou presencialmente no endereço Av. T-63, 1500, Sala 804 - Setor Bueno, Goiânia - GO, 74230-100, de segunda a sexta, das 8h às 18h, e aos sábados, das 8h às 12h. Respondemos no prazo previsto na LGPD. Você também pode apresentar reclamação à Autoridade Nacional de Proteção de Dados (ANPD).</p>
+
+    <h2>8. Política de Cookies</h2>
+    <p>Cookies são pequenos arquivos gravados no seu navegador. No primeiro acesso, você escolhe quais categorias aceitar. Fora os necessários, todas começam desativadas. Você pode mudar a escolha quando quiser em <button type="button" class="link-botao" data-gerenciar-cookies>Gerenciar cookies</button>.</p>
+    <div class="tabela-rolagem">
+      <table>
+        <caption class="visualmente-oculto">Cookies e armazenamento usados no site</caption>
+        <thead>
+          <tr><th scope="col">Cookie</th><th scope="col">Categoria</th><th scope="col">Finalidade</th><th scope="col">Duração</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>lumiar-consentimento (armazenamento local)</td><td>Necessários</td><td>Guarda a sua escolha de cookies, com data e hora e as categorias aceitas.</td><td>12 meses</td></tr>
+          <tr><td>NID (google.com)</td><td>Funcionais</td><td>Definido pelo Google ao carregar o mapa; guarda preferências e ajuda a proteger contra abuso.</td><td>6 meses</td></tr>
+          <tr><td>AEC (google.com)</td><td>Funcionais</td><td>Definido pelo Google ao carregar o mapa; usado para detectar spam e fraude.</td><td>6 meses</td></tr>
+          <tr><td>SOCS (google.com)</td><td>Funcionais</td><td>Definido pelo Google ao carregar o mapa; guarda o estado das escolhas de cookies no Google.</td><td>13 meses</td></tr>
+          <tr><td>Nenhum no momento</td><td>Estatísticas</td><td>Reservado para ferramentas de análise de visitas, que só serão ativadas com o seu consentimento.</td><td>—</td></tr>
+          <tr><td>Nenhum no momento</td><td>Marketing</td><td>Reservado para pixels de anúncios, que só serão ativados com o seu consentimento.</td><td>—</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Os cookies do Google são controlados pelo próprio Google, e os nomes e prazos podem mudar.</p>
+
+    <h2>9. Alterações desta política</h2>
+    <p>Esta política pode ser atualizada. A data da versão em vigor fica sempre no topo da página.</p>
+  </article>
+</main>
+
+<footer class="rodape">
+  <div class="container">
+    <div class="rodape-grid">
+      <div class="rodape-marca">
+        <a href="/" aria-label="Lumiar Energia Solar, voltar ao início"><img src="/assets/img/logo-branco.webp" alt="Lumiar Energia Solar" width="480" height="158" loading="lazy"></a>
+        <p>Sua conta de luz no tempo certo do sol</p>
+        <ul class="redes">
+          <li><a href="https://instagram.com/lumiarsolar" target="_blank" rel="noopener" aria-label="Instagram da Lumiar Energia Solar"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".5"/></svg></a></li>
+          <li><a href="https://facebook.com/lumiarsolar" target="_blank" rel="noopener" aria-label="Facebook da Lumiar Energia Solar"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg></a></li>
+        </ul>
+      </div>
+      <nav aria-label="Navegação do rodapé">
+        <p class="rodape-titulo">Navegação</p>
+        <ul>
+          <li><a href="/#servicos">Serviços</a></li>
+          <li><a href="/#simulador">Simulador</a></li>
+          <li><a href="/#sobre">Sobre</a></li>
+          <li><a href="/#faq">FAQ</a></li>
+          <li><a href="/#contato">Contato</a></li>
+        </ul>
+      </nav>
+      <div>
+        <p class="rodape-titulo">Contato</p>
+        <address>
+          <ul>
+            <li><a href="tel:+5562900000000">(62) 90000-0000</a></li>
+            <li><a href="https://wa.me/5562900000000?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Lumiar.%20%28Rodap%C3%A9%29" target="_blank" rel="noopener">WhatsApp (62) 90000-0000</a></li>
+            <li>Av. T-63, 1500, Sala 804 - Setor Bueno, Goiânia - GO, 74230-100</li>
+          </ul>
+        </address>
+      </div>
+      <div>
+        <p class="rodape-titulo">Horário</p>
+        <p>Seg a Sex 8h às 18h | Sáb 8h às 12h</p>
+      </div>
+    </div>
+    <div class="rodape-base">
+      <div class="rodape-links">
+        <a href="/privacidade.html">Política de Privacidade</a>
+        <button type="button" class="link-botao" data-gerenciar-cookies>Gerenciar cookies</button>
+      </div>
+      <p>© 2026 Lumiar Energia Solar. Todos os direitos reservados.</p>
+      <p>Projeto exemplo: empresa fictícia criada para portfólio.</p>
+      <p>Desenvolvido por Duplo A Studio</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

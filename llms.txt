@@ -1,0 +1,33 @@
+# Lumiar Energia Solar
+
+> Empresa de energia solar fotovoltaica em Goiânia (GO). Projeto, instalação e homologação na Equatorial Goiás, com engenheiro eletricista próprio registrado no CREA. Atende residências, empresas e propriedades rurais em Goiânia e região metropolitana.
+
+Projeto exemplo de portfólio: empresa, números, depoimentos e contatos são fictícios.
+
+## Serviços
+
+- Energia solar residencial: projeto, instalação e homologação de sistema solar para casas.
+- Energia solar para empresas: sistemas para comércios e empresas reduzirem o custo fixo de energia.
+- Energia solar rural: sistemas para propriedades rurais, irrigação e agroindústria.
+- Manutenção e limpeza de placas: limpeza, inspeção e monitoramento para manter a geração em dia.
+
+## Diferenciais
+
+- Engenheiro eletricista próprio com registro no CREA
+- Homologação com a Equatorial feita pela empresa
+- Monitoramento da geração pelo aplicativo
+- Garantia de 25 anos nos painéis
+- Simulação gratuita a partir da conta de luz
+- Residencial a partir de R$ 12 mil, financiamento em até 84x
+
+## Contato
+
+- Endereço: Av. T-63, 1500, Sala 804 - Setor Bueno, Goiânia - GO, 74230-100
+- Telefone e WhatsApp: (62) 90000-0000
+- Horário: Seg a Sex 8h às 18h | Sáb 8h às 12h
+- Área atendida: Setor Bueno, Setor Marista, Setor Oeste, Jardim Goiás, Aparecida de Goiânia, Senador Canedo
+
+## Páginas
+
+- [Página inicial](https://lumiarsolar.com.br/): serviços, simulador de economia, como funciona, depoimentos e perguntas frequentes
+- [Política de Privacidade e Cookies](https://lumiarsolar.com.br/privacidade.html)
